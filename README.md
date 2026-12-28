@@ -1,88 +1,79 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=26&duration=3500&pause=1200&color=C9A66B&center=true&vCenter=true&width=600&height=50&lines=Jeswin+Tom;Student+%C2%B7+Builder+%C2%B7+Debugger" alt="Jeswin Tom" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=200&text=Jeswin%20Tom&fontSize=54&fontColor=ffffff&desc=AI%2FML%20%C2%B7%20Backend%20%C2%B7%20Computer%20Vision&descSize=18&descAlignY=68" width="100%" alt="Jeswin Tom: AI/ML, Backend, Computer Vision" />
 
-```
-═══════════════════════════════════════
-   Kochi, Kerala  ·  MSc AI
-═══════════════════════════════════════
-```
+MSc Computer Science (AI) at CUSAT, Kochi · Open to opportunities
+
+[![Portfolio](https://img.shields.io/badge/Visit_my_portfolio-jeswin.me-2EA043?style=for-the-badge)](https://jeswin.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/jeswin-tom-0a868537b) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeswintom8@gmail.com)
 
 </div>
 
-## ✎ Notes
+## About
 
-```
-I build things to learn how they work, and learn
-to build them better. Currently pursuing an MSc in
-Computer Science (AI) at CUSAT, with a BSc in
-Mathematics behind me.
+I build things to learn how they work, and learn to build them better. My background is in Mathematics, and I now work on AI: RAG, agentic pipelines and FastAPI backends.
 
-Bugs are puzzles. Most of them turn out to be typos.
-```
+## Featured work
 
-```
-Focus ........ AI/ML · Backend · Computer Vision
-Currently .... FastAPI, RAG, agentic pipelines
-Status ....... Open to opportunities
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jeswintom22/ChainSleuth"><img src="https://raw.githubusercontent.com/jeswintom22/ChainSleuth/main/docs/screenshots/dashboard.png" width="100%" alt="ChainSleuth screenshot" /></a>
+<h3><a href="https://github.com/jeswintom22/ChainSleuth">ChainSleuth</a></h3>
+<p>Explainable agent that investigates procurement anomalies on a knowledge graph.</p>
+<p><code>FalkorDB</code> <code>GraphRAG</code> <code>Cypher</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jeswintom22/Quantum-ML-for-Autism-Classification-"><img src="https://raw.githubusercontent.com/jeswintom22/Quantum-ML-for-Autism-Classification-/main/reports/screenshots/ui_home.png" width="100%" alt="NeuroQ-ASD screenshot" /></a>
+<h3><a href="https://github.com/jeswintom22/Quantum-ML-for-Autism-Classification-">NeuroQ-ASD</a></h3>
+<p>Quantum vs classical models for autism classification from brain MRI. Team of two.</p>
+<p><code>Qiskit</code> <code>QSVM</code> <code>VQC</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jeswintom22/ThinkTank"><img src="https://raw.githubusercontent.com/jeswintom22/ThinkTank/main/screenshots/image%204.png" width="100%" alt="ThinkTank screenshot" /></a>
+<h3><a href="https://github.com/jeswintom22/ThinkTank">ThinkTank</a></h3>
+<p>A council of LLM agents debates your question, then delivers a verdict.</p>
+<p><code>FastAPI</code> <code>OpenAI</code> <code>Anthropic</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jeswintom22/ClassSight"><img src="https://raw.githubusercontent.com/jeswintom22/ClassSight/main/docs/screenshots/workspace.png" width="100%" alt="ClassSight screenshot" /></a>
+<h3><a href="https://github.com/jeswintom22/ClassSight">ClassSight</a></h3>
+<p>Reads the classroom board through a webcam and explains it in real time.</p>
+<p><code>FastAPI</code> <code>EasyOCR</code> <code>WebSockets</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jeswintom22/Orbit-Rescue"><img src="https://raw.githubusercontent.com/jeswintom22/Orbit-Rescue/main/screenshot.png" width="100%" alt="Orbit Rescue screenshot" /></a>
+<h3><a href="https://github.com/jeswintom22/Orbit-Rescue">Orbit Rescue</a></h3>
+<p>Pixel-art game: deflect asteroids with gravity and defend the planets.</p>
+<p><code>Game</code> <code>JavaScript</code> · <a href="https://orbit-rescue.vercel.app">Play it</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jeswintom22/FixOps">FixOps</a></h3>
+<p>AI-powered incident management platform.</p>
+<p><code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+<h3><a href="https://github.com/jeswintom22/DisasterRes-Net">DisasterRes-Net</a></h3>
+<p>Hybrid CNN + texture-feature disaster image classifier with Grad-CAM explainability.</p>
+<p><code>TensorFlow</code> <code>scikit-learn</code> <code>Flask</code></p>
+</td>
+</tr>
+</table>
 
----
+**More:** [ASD Detection from MRI](https://github.com/jeswintom22/autism-detection-) · [API Contract Guardian](https://github.com/jeswintom22/API-Contract-Guardian) · [AttendX](https://github.com/jeswintom22/AttendX) (2nd prize, Build-A-Thon 2.0) · [AI Skill Gap Analyzer](https://github.com/jeswintom22/ai-skill-gap)
 
-## ✎ Selected Works
+## Skills
 
-```
-No. 01 ─ FixOps
-         AI-powered incident management platform.
-         FastAPI · PostgreSQL · Redis · Docker
-```
+<div align="center">
 
-```
-No. 02 ─ ClassSight
-         Reads the classroom board through a webcam
-         and explains it in real time.
-         FastAPI · EasyOCR · WebSockets · Grok API
-```
+<img src="https://skillicons.dev/icons?i=py,c,js,tensorflow,sklearn,opencv,fastapi,flask,nodejs,postgres,redis,sqlite,docker,git,postman,linux&perline=8" alt="Python, C, JavaScript, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, Node.js, PostgreSQL, Redis, SQLite, Docker, Git, Postman, Linux" />
 
-```
-No. 03 ─ AttendX
-         Face-recognition attendance. 2nd prize,
-         Build-A-Thon 2.0.
-         Flask · OpenCV · SQLite
-```
+Also: SQL · Transformers · LangChain · RAG · WebSockets · pgvector · n8n
 
-```
-No. 04 ─ DisasterRes-Net
-         Hybrid CNN + texture-feature disaster image
-         classifier with Grad-CAM explainability.
-         TensorFlow · scikit-learn · Flask
-```
+</div>
 
-```
-No. 05 ─ AI Skill Gap Analyzer
-         Resume + job description in, 30-day learning
-         roadmap out.
-         FastAPI · sentence-transformers · Ollama
-```
-
-[`fixops`](https://github.com/jeswintom22/fixops) · [`classsight`](https://github.com/jeswintom22/classsight) · [`attendx`](https://github.com/jeswintom22/attendx) · [`disasterres-net`](https://github.com/jeswintom22/disasterres-net) · [`ai-skill-gap`](https://github.com/jeswintom22/ai-skill-gap)
-
----
-
-## ✎ Toolbox
-
-```
-Languages ..... Python · C · SQL · JavaScript
-AI / ML ....... TensorFlow · scikit-learn · OpenCV
-                Transformers · LangChain · RAG
-Backend ....... FastAPI · Flask · Node.js · WebSockets
-Data .......... PostgreSQL · Redis · SQLite · pgvector
-Tools ......... Docker · Git · Postman · n8n · Linux
-```
-
----
-
-## ✎ Contribution Activity
+## Activity
 
 <div align="center">
 
@@ -92,16 +83,6 @@ Tools ......... Docker · Git · Postman · n8n · Linux
   <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/jeswintom22/jeswintom22/output/pacman-contribution-graph.svg">
 </picture>
 
-</div>
-
----
-
-## ✎ Correspondence
-
-<div align="center">
-
-[jeswintom8@gmail.com](mailto:jeswintom8@gmail.com)  ·  [LinkedIn](https://linkedin.com/in/jeswin-tom-0a868537b)  ·  [GitHub](https://github.com/jeswintom22)
-
-<sub>·Powered by too much caffeine. ☕</sub>
+### [See the full portfolio at jeswin.me →](https://jeswin.me)
 
 </div>
